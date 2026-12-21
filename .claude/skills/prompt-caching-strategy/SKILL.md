@@ -152,13 +152,13 @@ and 2,000 output tokens. Assume one prefix write and nine full prefix reads.
 | Output | 20,000 | $15.00 | $0.3000 |
 | Storage | 0 token-hours | $0.00 | $0.0000 |
 
-Baseline: 120,000 input tokens at $3 plus the same output = **$0.6600**.
+Baseline: 120,000 input tokens at \$3 plus the same output = **$0.6600**.
 With caching: **$0.4245**, savings **$0.2355**. The write premium is included;
 the $0.3000 output bill remains unchanged. An output-heavy workload has the same
 absolute input savings under these assumptions, a smaller fraction of total cost.
 
 If an explicit cache retains 10,000 tokens for two hours at a hypothetical
-$1 per million-token-hour, add **$0.0200** storage. Actual cost becomes
+\$1 per million-token-hour, add **$0.0200** storage. Actual cost becomes
 **$0.4445**. Use the selected Gemini endpoint's prices for a real estimate.
 
 For a one-off call, that prefix write costs $0.0375 rather than $0.0300 ordinary

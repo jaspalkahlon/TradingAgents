@@ -161,9 +161,9 @@ total() {
 # from --untracked --exclude-standard. Explicit paths also cover skip-worktree
 # and assume-unchanged files. These working-tree sets overlap; do not sum them.
 list_result() {
-  result_rc=$1
-  result_file=$2
-  result_where=$3
+  result_rc=\$1
+  result_file=\$2
+  result_where=\$3
   if [ "$result_rc" -gt 1 ]; then
     echo "secret scan listing NOT run in $result_where: scan failed" >&2
   elif ! list <"$result_file"; then
